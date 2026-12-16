@@ -1,0 +1,20 @@
+{
+  "name": "menumind",
+  "version": "1.0.0",
+  "description": "MenuMind AI — analytics for restaurants with optional OpenAI AI Analyst backend",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "check": "node --check server/index.js && node --check server/ai.js && node --check server/config.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "openai": "^4.77.0"
+  },
+  "private": true
+}
